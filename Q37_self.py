@@ -1,0 +1,14 @@
+class Employee:
+
+    def __init__(self, name, salary):
+        self.name = name
+        self.salary = salary
+
+    def display(self):
+        print("Name:", self.name)
+        print("Salary:", self.salary)
+
+
+employee1 = Employee("John", 50000)
+
+employee1.display()
